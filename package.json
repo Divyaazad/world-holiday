@@ -1,6 +1,6 @@
 {
   "name": "@Divya1771/world-holiday",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "source": "src/frontend/index.jsx",
   "main": "dist/index.umd.js",
   "module": "dist/frontend/index.modern.js",
