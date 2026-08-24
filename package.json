@@ -1,5 +1,5 @@
 {
-  "name": "world-holiday",
+  "name": "@Divya1771/world-holiday",
   "version": "1.0.1",
   "source": "src/frontend/index.jsx",
   "main": "dist/index.umd.js",
